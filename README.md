@@ -38,3 +38,10 @@ Requirements: [XAMPP](https://www.apachefriends.org/) (Apache) and [Git](https:/
    ```bash
    cd C:\xampp\htdocs
    git clone [https://github.com/chelseabianes28-hue/hausmatcha.git](https://github.com/chelseabianes28-hue/hausmatcha.git)
+
+### Live Demo
+
+
+### Developers
+
+Chelsea Enya Sophia A. Bianes: sole developer (design, front-end, interactive canvas, and deployment)
