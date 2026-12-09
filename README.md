@@ -1,32 +1,31 @@
 # HausMatcha
 
-HausMatcha is a zero-login boutique digital recipe book and custom drink builder for hot matcha lattes, iced specialty blends, and matcha baked goods.
+HausMatcha – Interactive matcha recipe book and "Matcha For You" pantry matcher with custom drink building and shareable café receipts.
 
 > Status: Completed & Deployed.
 
 ## Description
 
-HausMatcha is a web application designed for home baristas and matcha lovers who want café-quality recipes without creating an account or managing passwords. Users can browse curated Hot, Iced, and Baked matcha recipes, customize sweetness and milk bases in real time, use the Matcha For You builder to craft bespoke drinks based on ingredients they already have in their house, and share their exact creations via URL query links or downloadable café receipt tickets.
+HausMatcha is a zero-login web application designed for home baristas and matcha lovers who want café-quality recipes without creating an account or managing passwords. Users can browse curated Hot, Iced, and Baked matcha recipes, customize sweetness and bases in real time, use the **Matcha For You** pantry matcher—where selecting ingredients already in their house automatically reveals every matcha drink or bake they can make—and share their exact creations via URL query links or downloadable HTML5 Canvas café receipt tickets.
 
 ## Features
 
 ### Menu & Recipe Customizer
 
-* Browse curated recipes across **Hot Matcha**, **Iced Matcha**, and **Baked Matcha** (Matcha Banana Pudding, Molten Matcha Lava Cake, White Choc Chunk Cookies)
-* Adjust sweetness levels (`0%` to `150%`) with automatic sweetener measurement recalculation
-* Switch milk and liquid bases (Oat, Whole, Soy, Almond, or Coconut Water) and add custom preparation twists
-* Zero-login experience—no registration or database required
+* **Hot Matcha:** Velvet Usucha Oat Latte, Hot Dirty Matcha, and Cinnamon Brown Sugar Matcha (with ground cinnamon infused directly into the brown sugar)
+* **Iced Matcha:** Coconut Juice Matcha (chilled coconut juice topped with whipped matcha foam), Ube Cloud Matcha (whipping cream blended with ube flavoring and ube halaya), Iced Dirty Matcha, Dark Choco Matcha, Toasted Cereal Milk Matcha, and Strawberry Matcha
+* **Baked Matcha:** Matcha Banana Pudding, Molten Matcha Lava Cake, and Matcha White Choc Chunk Cookies
+* Adjust sweetness levels (`0%` to `150%`) and switch milk or liquid bases in real time with no registration required
 
-### Matcha For You (Bespoke Builder & Pantry Matcher)
+### Matcha For You (Kitchen Pantry Matcher)
 
-* Select temperature (**Hot** or **Iced**), milk/liquid base, sweetness level, and custom drink name
-* Check off available kitchen ingredients in the **In Your House** pantry panel to highlight matching add-ons (Vanilla Sweet Cream Foam, Dirty Espresso Shot, Ube Halaya Swirl, Dark Choco Swirl, Strawberry Purée, and more)
-* Auto-generate step-by-step preparation instructions tailored to your chosen add-ons
+* Select the ingredients you currently have at home (`Ceremonial Matcha`, `Coconut Juice`, `Ube Halaya`, `Whipping Cream`, `Espresso Shot`, `Cinnamon`, `Ripe Bananas`, and more)
+* Automatically filters and displays all matching Hot, Iced, and Baked recipes you can make right away
 
 ### Shareable Links & Receipt Generator
 
-* **URL-Encoded Recipe Sharing:** Automatically syncs custom drink settings into the browser URL (`?mode=foryou&fyTemp=Iced...`) so shared links load the exact customization on any device
-* **Downloadable Café Receipt:** Renders a live retro café ticket using HTML5 Canvas that exports as a crisp `.png` image for social sharing
+* **URL-Encoded Recipe Sharing:** Syncs custom drink settings into the browser URL so shared links load the exact customization on any device
+* **Downloadable Café Receipt:** Renders a live retro café ticket using HTML5 Canvas that exports as a `.png` image for social sharing
 
 ## Installation Instructions
 
@@ -37,7 +36,7 @@ Requirements: [XAMPP](https://www.apachefriends.org/) (Apache) and [Git](https:/
 
    ```bash
    cd C:\xampp\htdocs
-   git clone [https://github.com/chelseabianes28-hue/hausmatcha.git](https://github.com/chelseabianes28-hue/hausmatcha.git)
+   git clone [https://github.com/chelseabianes28-hue/HausMatcha.git](https://github.com/chelseabianes28-hue/HausMatcha.git)
 
 ### Live Demo
 
