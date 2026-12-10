@@ -27,17 +27,6 @@ HausMatcha is a zero-login web application designed for home baristas and matcha
 * **URL-Encoded Recipe Sharing:** Syncs custom drink settings into the browser URL so shared links load the exact customization on any device
 * **Downloadable Café Receipt:** Renders a live retro café ticket using HTML5 Canvas that exports as a `.png` image for social sharing
 
-## Installation Instructions
-
-Requirements: [XAMPP](https://www.apachefriends.org/) (Apache) and [Git](https://git-scm.com/).
-
-1. Start XAMPP and run **Apache**.
-2. Clone the repository into the XAMPP `htdocs` folder:
-
-   ```bash
-   cd C:\xampp\htdocs
-   git clone [https://github.com/chelseabianes28-hue/HausMatcha.git](https://github.com/chelseabianes28-hue/HausMatcha.git)
-
 ### Live Demo
 
 
