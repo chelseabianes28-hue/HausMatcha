@@ -2,7 +2,7 @@
 
 HausMatcha – Interactive matcha recipe book and "Matcha For You" pantry matcher with custom drink building and shareable café receipts.
 
-> Status: Completed & Deployed.
+> Status: Completed and Deployed.
 
 ## Description
 
@@ -29,6 +29,7 @@ HausMatcha is a zero-login web application designed for home baristas and matcha
 
 ### Live Demo
 
+http://hausmatcha.free.je
 
 ### Developers
 
